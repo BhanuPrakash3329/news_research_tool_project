@@ -1,0 +1,10 @@
+# Ignore env files (secrets)
+.env
+*.env
+
+# (Temporary) Ignore notebooks to avoid key inside .ipynb
+notebooks/*.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
